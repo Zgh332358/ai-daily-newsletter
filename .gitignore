@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local env
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and debug artifacts
+*.log
+logs/
+debug_ai_response_*.txt
+
+# Outputs (keep one sample)
+output/*.md
+output/*.html
+output/*.pdf
+!output/ai_newsletter_2026-01-28.md
+
+# Test cache / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db

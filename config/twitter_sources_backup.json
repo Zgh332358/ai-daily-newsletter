@@ -1,0 +1,23 @@
+{
+  "说明": "这是 Twitter 源的备份配置，等 RSSHub 部署好后可以恢复使用",
+  "twitter_nitter": [
+    "https://nitter.net/sama/rss",
+    "https://nitter.net/karpathy/rss",
+    "https://nitter.net/AnthropicAI/rss",
+    "https://nitter.net/gdb/rss",
+    "https://nitter.net/ylecun/rss",
+    "https://nitter.net/goodside/rss",
+    "https://nitter.net/simonw/rss",
+    "https://nitter.net/swyx/rss"
+  ],
+  "twitter_rsshub_template": [
+    "http://你的服务器IP:1200/twitter/user/sama",
+    "http://你的服务器IP:1200/twitter/user/karpathy",
+    "http://你的服务器IP:1200/twitter/user/AnthropicAI",
+    "http://你的服务器IP:1200/twitter/user/gdb",
+    "http://你的服务器IP:1200/twitter/user/ylecun",
+    "http://你的服务器IP:1200/twitter/user/goodside",
+    "http://你的服务器IP:1200/twitter/user/simonw",
+    "http://你的服务器IP:1200/twitter/user/swyx"
+  ]
+}
